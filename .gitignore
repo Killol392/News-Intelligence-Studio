@@ -1,0 +1,46 @@
+# macOS
+.DS_Store
+__MACOSX/
+._*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+*.egg-info/
+dist/
+.dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Raw datasets — too large and licensed; download separately (see README)
+data/raw/
+
+# Cached evidence corpus — 68MB, regenerable from raw data
+data/processed/evidence_corpus_from_raw.csv
+
+# Note: trained models/ and benchmark results/ are intentionally committed
+# as part of this archived submission so the repo runs out of the box.
